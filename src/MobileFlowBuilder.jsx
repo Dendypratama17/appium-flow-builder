@@ -1181,7 +1181,7 @@ function ElementCombobox({ elementsByPage, value, onChange, colors, baseStyle, o
 
 export default function MobileFlowBuilder() {
   const [flowName, setFlowName] = useState("");
-  const [appId, setAppId] = useState("com.privygate.privyid.stg");
+  const [appId, setAppId] = useState("com.example.app");
   const [rawInput, setRawInput] = useState("");
   const [elements, setElements] = useState([]);
   const [parseError, setParseError] = useState(null);
@@ -1804,7 +1804,7 @@ export default function MobileFlowBuilder() {
                 overflow: "hidden",
               }}
             >
-              <img src="/logo_privy.png" alt="Privy" style={{ height: 26, width: 26, objectFit: "contain" }} />
+              <img src="/favicon.svg" alt="" style={{ height: 26, width: 26, objectFit: "contain" }} />
             </div>
             <span style={labelStyle}>Checkpoint Builder</span>
           </div>
